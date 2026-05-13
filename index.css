@@ -1,0 +1,12 @@
+export default function Suggestions() {
+  return (
+    <div className="card">
+      <h2>AI Suggestions</h2>
+      <ul>
+        <li>💡 Complete your tasks</li>
+        <li>💡 Review notes</li>
+        <li>💡 Plan your day</li>
+      </ul>
+    </div>
+  );
+}
